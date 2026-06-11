@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="3D建模与地编作品集 - 专业3D艺术家与关卡设计师">
+    <title>作品集 | 3D Artist & Level Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="bg-effects">
+        <div class="bg-orb bg-orb-1"></div>
+        <div class="bg-orb bg-orb-2"></div>
+        <div class="bg-orb bg-orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Portfolio</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#portfolio">作品集</a></li>
+                <li><a href="#contact">联系我</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-tag">欢迎来到我的作品世界</div>
+                    <h1 class="hero-name">[你的名字]</h1>
+                    <p class="hero-role">3D Artist & Level Designer</p>
+                    <p class="hero-desc">
+                        专注于3D建模与地编设计，用创意和技术打造沉浸式的视觉体验。
+                        热爱探索数字艺术的无限可能，将想象力转化为令人惊叹的作品。
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#portfolio" class="btn btn-primary">
+                            <span>查看作品</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17l9.2-9.2M17 17V7H7"/>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">联系我</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-wrapper">
+                        <img src="images/hero/hero.jpg" alt="Hero" class="hero-image" loading="eager" fetchpriority="high">
+                    </div>
+                    <div class="hero-float-card hero-float-card-1">
+                        <div class="float-card-number">5+</div>
+                        <div class="float-card-label">年经验</div>
+                    </div>
+                    <div class="hero-float-card hero-float-card-2">
+                        <div class="float-card-number">50+</div>
+                        <div class="float-card-label">完成项目</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">关于我</span>
+                <h2 class="section-title">了解我的故事</h2>
+                <p class="section-desc">热爱3D艺术，专注于创造令人难忘的视觉体验</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-wrapper fade-in-left">
+                    <img src="images/about/本人照片.jpeg" alt="本人照片" class="about-image" loading="lazy">
+                </div>
+                <div class="about-content fade-in-right">
+                    <h3>3D艺术家 & 地编设计师</h3>
+                    <p class="about-text">
+                        我是一名充满热情的3D艺术家和关卡设计师，拥有多年的游戏和影视行业经验。
+                        擅长将创意概念转化为精美的3D模型和沉浸式的游戏环境。
+                        对细节的极致追求和对新技术的不断探索，使我能够持续交付高质量的作品。
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">年工作经验</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">完成项目</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">合作客户</div>
+                        </div>
+                    </div>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div class="info-content">
+                                <div class="info-label">所在城市</div>
+                                <div class="info-value">[城市名称]</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">💼</div>
+                            <div class="info-content">
+                                <div class="info-label">求职状态</div>
+                                <div class="info-value">随时到岗</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📧</div>
+                            <div class="info-content">
+                                <div class="info-label">电子邮箱</div>
+                                <div class="info-value">[your-email@example.com]</div>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">📱</div>
+                            <div class="info-content">
+                                <div class="info-label">联系电话</div>
+                                <div class="info-value">[手机号码]</div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="assets/resume/6_耿璐瑶作品集.pdf" download="耿璐瑶作品集.pdf" class="btn btn-primary">
+                        <span>下载简历</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7 10 12 15 17 10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">专业技能</span>
+                <h2 class="section-title">我的技能树</h2>
+                <p class="section-desc">多年积累的专业技能，确保每个项目的高质量交付</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category fade-in">
+                    <div class="skill-category-title">
+                        <div class="skill-category-icon">🎨</div>
+                        3D建模
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">💎</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">硬表面建模</span>
+                                <span class="skill-tag-level">精通</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🌿</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">有机体建模</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🏗️</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">场景建模</span>
+                                <span class="skill-tag-level">精通</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">📐</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">UV展开</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🎭</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">角色建模</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-category-title">
+                        <div class="skill-category-icon">🗺️</div>
+                        地编/关卡设计
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🎮</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">关卡设计</span>
+                                <span class="skill-tag-level">精通</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🌍</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">环境搭建</span>
+                                <span class="skill-tag-level">精通</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">💡</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">灯光布局</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">✨</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">氛围营造</span>
+                                <span class="skill-tag-level">精通</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🎬</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">场景叙事</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-category-title">
+                        <div class="skill-category-icon">🖥️</div>
+                        软件技能
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">📦</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">3ds Max</span>
+                                <span class="skill-tag-level">精通</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🎯</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">Unreal Engine</span>
+                                <span class="skill-tag-level">精通</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🎨</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">Substance Painter</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🔶</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">Blender</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🖌️</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">Maya</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🪨</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">ZBrush</span>
+                                <span class="skill-tag-level">了解</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category fade-in">
+                    <div class="skill-category-title">
+                        <div class="skill-category-icon">✨</div>
+                        其他技能
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🎭</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">材质制作</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">⚡</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">渲染优化</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">🖼️</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">Photoshop</span>
+                                <span class="skill-tag-level">熟练</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">📐</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">Marvelous Designer</span>
+                                <span class="skill-tag-level">了解</span>
+                            </div>
+                        </div>
+                        <div class="skill-tag">
+                            <span class="skill-tag-icon">📋</span>
+                            <div class="skill-tag-content">
+                                <span class="skill-tag-name">项目管理</span>
+                                <span class="skill-tag-level">了解</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">作品集</span>
+                <h2 class="section-title">精选作品展示</h2>
+                <p class="section-desc">每个作品都倾注了创意与技术的完美结合</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="3d">3D建模</button>
+                <button class="filter-btn" data-filter="level">地编</button>
+                <button class="filter-btn" data-filter="video">视频</button>
+            </div>
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Portfolio items will be dynamically generated -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">工作经历</span>
+                <h2 class="section-title">职业发展历程</h2>
+                <p class="section-desc">多年行业经验的积累与成长</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022 - 至今</div>
+                    <h3 class="timeline-title">高级3D艺术家</h3>
+                    <p class="timeline-company">[公司名称]</p>
+                    <p class="timeline-desc">
+                        负责游戏场景的3D建模和地编设计工作，参与多个AAA级游戏项目的环境制作。
+                        带领团队完成多个大型场景的搭建，优化渲染性能提升30%。
+                    </p>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2020 - 2022</div>
+                    <h3 class="timeline-title">3D建模师</h3>
+                    <p class="timeline-company">[公司名称]</p>
+                    <p class="timeline-desc">
+                        主要负责硬表面建模和场景道具制作，参与了多款手游和端游的资产制作。
+                        熟练掌握PBR工作流程，确保模型在不同平台上的高质量呈现。
+                    </p>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2019 - 2020</div>
+                    <h3 class="timeline-title">初级3D美术</h3>
+                    <p class="timeline-company">[公司名称]</p>
+                    <p class="timeline-desc">
+                        入行初期，专注于学习3D建模基础和游戏美术规范。
+                        参与了多个外包项目，快速掌握了行业标准工作流程。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">联系我</span>
+                <h2 class="section-title">开始合作</h2>
+                <p class="section-desc">有项目合作或工作机会？欢迎联系我</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-card fade-in">
+                    <h3>让我们一起创造精彩</h3>
+                    <p class="contact-text">
+                        无论是游戏开发、影视制作还是其他创意项目，<br>
+                        我都期待与您合作，将您的想法变为现实。
+                    </p>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-label">电子邮箱</div>
+                            <div class="contact-value">[your-email@example.com]</div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-label">联系电话</div>
+                            <div class="contact-value">[手机号码]</div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-label">微信</div>
+                            <div class="contact-value">[微信号]</div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-label">所在地区</div>
+                            <div class="contact-value">[城市名称]</div>
+                        </div>
+                    </div>
+                    <div class="social-section">
+                        <p class="social-title">关注我的作品平台</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" title="ArtStation">🎨</a>
+                            <a href="#" class="social-link" title="B站">📺</a>
+                            <a href="#" class="social-link" title="Behance">🅱️</a>
+                            <a href="#" class="social-link" title="小红书">📕</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    © 2024 [你的名字]. All rights reserved.
+                </div>
+                <div class="footer-links">
+                    <a href="#home">首页</a>
+                    <a href="#about">关于</a>
+                    <a href="#portfolio">作品</a>
+                    <a href="#contact">联系</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="返回顶部">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+
+    <!-- Project Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <button class="modal-close" id="modalClose">✕</button>
+            </div>
+            <div class="modal-gallery" id="modalGallery">
+                <!-- Gallery content will be dynamically generated -->
+            </div>
+            <div class="modal-content">
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <div class="modal-meta" id="modalMeta"></div>
+                <p class="modal-desc" id="modalDesc"></p>
+                <div class="modal-software" id="modalSoftware"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
